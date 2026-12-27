@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+backend/.env
+.env
+.env.local
+
+# Local SQLite database & test artifacts (keep dev DB out of public GitHub)
+backend/*.db
+backend/*.db-wal
+backend/*.db-shm
+backend/scripts/*.txt
+
+# Duplicate dataset archive / extracted copy (kept locally untouched)
+1797832421911-twiggy_genie_v1/
+1797832421911-twiggy_genie_v1.zip
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Logs
+*.log
+
+# Build artifacts
+dist/
+build/
+node_modules/
+
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+
